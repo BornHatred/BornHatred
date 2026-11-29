@@ -32,6 +32,8 @@ $\color{#C11A2E}{\text{Very few boundaries/DNI at the moment}}$
 
 $\color{#C11A2E}{\text{And I'm not doing allat I can't do ts aesthetic thing ok...}}$ 
 
+$\color{#C11A2E}{\text{I'm a multishipper, so I kinda ship 1x1 with ANYONE cuz I need more content of them being with someone, I do encourage rarepairs... Ok?...}}$ 
+
 </details>
 
 <p align="center">
