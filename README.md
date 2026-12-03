@@ -58,7 +58,7 @@ $\color{#C11A2E}{\text{I'm a multishipper, so I kinda ship 1x1 with ANYONE cuz I
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&duration=6000&pause=1000&color=136E31&center=true&vCenter=true&width=435&lines=Q'U+4TE4G5+P3Z3" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&size=15&duration=6000&pause=1000&color=136E31&background=DC96FF00&center=true&random=true&width=435&lines=Q'U+4TE4G5+P3Z3;V0+F0L+D34NW+LZ1K+HD4UW.;1L'5+F0L+GN3J+Q3L.;JMF%2C+TM7+Q0M+U4F'L+Z1V3+4+D0F6." alt="Typing SVG" /></a>
 
 </div>
 
