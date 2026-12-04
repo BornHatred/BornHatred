@@ -38,7 +38,8 @@ $\color{#C11A2E}{\text{Multiship and Allchar}}$
 <summary>$\color{#C11A2E}{\text{Fictionhearted}}$ $\color{#1AC15A}{\text{1x1x1x1}}$</summary>
 
 <div align="center"> 
-  $\color{#C11A81}{\text{Fictionhearted describes someone who feels a deep emotional, spiritual, or identity-level connection with a fictional character, species, or concept, without identifying as them.}}$ 
+  $\color{#C11A81}{\text{Fictionhearted describes someone who feels a deep emotional, spiritual, <br>
+  or identity-level connection with a fictional character, species, or concept, without identifying as them.}}$ 
 </div>
 
 </details>
