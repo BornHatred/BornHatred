@@ -17,8 +17,8 @@
 
 
 <details>
-<summary>$\color{#C62A15}{\text{ＩＭＰＯＲＴＡＮＴ ＢＥＦＯＲＥ ＩＮＴＥＲＡＣＴＩＮＧ}}$</summary>
 
+<summary>$\color{#C62A15}{\text{ＩＭＰＯＲＴＡＮＴ ＢＥＦＯＲＥ ＩＮＴＥＲＡＣＴＩＮＧ}}$</summary>
 
 $\color{#C11A2E}{\text{VIE|ENG only}}$
 
@@ -32,7 +32,10 @@ $\color{#C11A2E}{\text{Very few boundaries/DNI at the moment}}$
 
 $\color{#C11A2E}{\text{And I'm not doing allat I can't do ts aesthetic thing ok...}}$ 
 
-$\color{#C11A2E}{\text{I'm a multishipper, so I kinda ship 1x1 with ANYONE cuz I need more content of them being with someone, I do encourage rarepairs... Ok?...}}$ 
+$\color{#C11A2E}{\text{Multiship and Allchar}}$ 
+
+  <summary>$\color{#C11A2E}{\text{Fictionhearted}}$</summary>:$\color{#C11A81}{\text{1x1x1x1}}$ 
+   $\color{#C11A81}{\text{Fictionhearted describes someone who feels a deep emotional, spiritual, or identity-level connection with a fictional character, species, or concept, without identifying as them.} </details>
 
 </details>
 
