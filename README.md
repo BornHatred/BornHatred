@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&duration=6000&pause=1000&color=24D45F&center=true&vCenter=true&width=435&lines=H3LL0+M0RT4L5+.;1+AM+N0T+3XP3CTIN6+GU3ST5+." alt="Typing SVG" /></a> 
 
-♡˚₊‧꒰ა  $\color{#A0CC11}{\text{Call me Vaeda or Vae for short ~ or you can give me ANOTHER name!! I'd take anything. Really.}}$ ໒꒱‧₊˚♡
+♡˚₊‧꒰ა  $\color{#A0CC11}{\text{Call me Vaeda or Vae for short ✦ or you can give me ANOTHER name!! I'd take anything. Really.}}$ ໒꒱‧₊˚♡
 
 ◌◞ $\color{#44CC11}{\text{Bisexual}}$  ┊ $\color{#44CC11}{\text{Any pronouns}}$ 
 
@@ -30,12 +30,18 @@ $\color{#C11A2E}{\text{I usually make typos, half on purpose half by accident}}$
 
 $\color{#C11A2E}{\text{Very few boundaries/DNI at the moment}}$ 
 
-$\color{#C11A2E}{\text{And I'm not doing allat I can't do ts aesthetic thing ok...}}$ 
+$\color{#C11A2E}{\text{And I'm not doing allat I can't do this aesthetic thing ok...}}$ 
 
 $\color{#C11A2E}{\text{Multiship and Allchar}}$ 
 
-  <summary>$\color{#C11A2E}{\text{Fictionhearted}}$</summary>:$\color{#C11A81}{\text{1x1x1x1}}$ 
-   $\color{#C11A81}{\text{Fictionhearted describes someone who feels a deep emotional, spiritual, or identity-level connection with a fictional character, species, or concept, without identifying as them.} </details>
+<details>
+<summary>$\color{#C11A2E}{\text{Fictionhearted}}$ $\color{#1AC15A}{\text{1x1x1x1}}$</summary>
+
+<div align="center"> 
+  $\color{#C11A81}{\text{Fictionhearted describes someone who feels a deep emotional, spiritual, or identity-level connection with a fictional character, species, or concept, without identifying as them.}}$ 
+</div>
+
+</details>
 
 </details>
 
@@ -66,3 +72,5 @@ $\color{#C11A2E}{\text{Multiship and Allchar}}$
 </div>
 
 </div>
+
+
