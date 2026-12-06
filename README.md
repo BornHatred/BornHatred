@@ -34,9 +34,6 @@ $\color{#C11A2E}{\text{And I'm not doing allat I can't do this aesthetic thing o
 
 $\color{#C11A2E}{\text{Multiship and Allchar}}$ 
 
-<a href="https://github.com/BornHatred/Other-things" target="_blank">
-   READ too or not
-
 <details>
 <summary>$\color{#C11A2E}{\text{Fictionhearted}}$ $\color{#1AC15A}{\text{1x1x1x1}}$</summary>
 
@@ -44,8 +41,11 @@ $\color{#C11A2E}{\text{Multiship and Allchar}}$
   $\color{#C11A81}{\text{Fictionhearted describes someone who feels a deep emotional, spiritual}}$ <br>
   $\color{#C11A81}{\text{or identity-level connection with a fictional character, species, or concept, without identifying as them.}}$ 
 </div>
-
 </details>
+<br>
+<a href="https://github.com/BornHatred/Other-things" target="_blank">
+   READ too or not I don car
+ </a> <br>
 
 </details>
 
