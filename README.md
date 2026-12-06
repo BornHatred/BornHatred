@@ -1,4 +1,4 @@
-<img width="1000" height="73" alt="miu" src="https://github.com/user-attachments/assets/cebd48a9-d562-4373-afac-20b5b2ae513f" />
+<img width="1000" alt="miu" src="https://github.com/user-attachments/assets/cebd48a9-d562-4373-afac-20b5b2ae513f" />
 
 <div align="center">
 
