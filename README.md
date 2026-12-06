@@ -34,6 +34,9 @@ $\color{#C11A2E}{\text{And I'm not doing allat I can't do this aesthetic thing o
 
 $\color{#C11A2E}{\text{Multiship and Allchar}}$ 
 
+<a href="https://github.com/BornHatred/Other-things" target="_blank">
+   READ too or not
+
 <details>
 <summary>$\color{#C11A2E}{\text{Fictionhearted}}$ $\color{#1AC15A}{\text{1x1x1x1}}$</summary>
 
