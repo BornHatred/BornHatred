@@ -58,7 +58,7 @@ $\color{#C11A2E}{\text{Multiship and Allchar}}$
 </p>
 
 
-<img width="437" height="34" alt="glitter" src="https://github.com/user-attachments/assets/f9332533-81a3-4a09-8fd6-ac04970afcda" />
+<img width="437" alt="glitter" src="https://github.com/user-attachments/assets/f9332533-81a3-4a09-8fd6-ac04970afcda" />
 
 <details>
   <summary><img width="490" height="11" alt="705461678-01b92baf-9b77-4ebd-81e0-08281ff5081a" src="https://github.com/user-attachments/assets/49f057b5-483b-4900-a170-ec8d292cf2a7" /></summary>
